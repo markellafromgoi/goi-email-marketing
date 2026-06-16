@@ -1,0 +1,135 @@
+<?php
+
+use Twig\Environment;
+use Twig\Error\LoaderError;
+use Twig\Error\RuntimeError;
+use Twig\Extension\CoreExtension;
+use Twig\Extension\SandboxExtension;
+use Twig\Markup;
+use Twig\Sandbox\SecurityError;
+use Twig\Sandbox\SecurityNotAllowedTagError;
+use Twig\Sandbox\SecurityNotAllowedFilterError;
+use Twig\Sandbox\SecurityNotAllowedFunctionError;
+use Twig\Source;
+use Twig\Template;
+use Twig\TemplateWrapper;
+
+/* @bundles/EmailBundle/Form/Type/DashboardBestHoursWidgetType.php */
+class __TwigTemplate_4835c023ca05a21a8bfa8ab8b0810149 extends Template
+{
+    private Source $source;
+    /**
+     * @var array<string, Template>
+     */
+    private array $macros = [];
+
+    public function __construct(Environment $env)
+    {
+        parent::__construct($env);
+
+        $this->source = $this->getSourceContext();
+
+        $this->parent = false;
+
+        $this->blocks = [
+        ];
+    }
+
+    protected function doDisplay(array $context, array $blocks = []): iterable
+    {
+        $macros = $this->macros;
+        // line 1
+        yield "<?php
+
+namespace Mautic\\EmailBundle\\Form\\Type;
+
+use Mautic\\CampaignBundle\\Form\\Type\\CampaignListType;
+use Mautic\\CoreBundle\\Form\\Type\\TimeFormatType;
+use Mautic\\LeadBundle\\Form\\Type\\CompanyListType;
+use Mautic\\LeadBundle\\Form\\Type\\LeadListType;
+use Symfony\\Component\\Form\\AbstractType;
+use Symfony\\Component\\Form\\FormBuilderInterface;
+
+/**
+ * @extends AbstractType<mixed>
+ */
+class DashboardBestHoursWidgetType extends AbstractType
+{
+    public function buildForm(FormBuilderInterface \$builder, array \$options): void
+    {
+        \$builder->add(
+            \x27timeFormat\x27,
+            TimeFormatType::class
+        );
+
+        \$builder->add(
+            \x27companyId\x27,
+            CompanyListType::class,
+            [
+                \x27label\x27       => \x27mautic.email.companyId.filter\x27,
+                \x27label_attr\x27  => [\x27class\x27 => \x27control-label\x27],
+                \x27attr\x27        => [\x27class\x27 => \x27form-control\x27],
+                \x27empty_data\x27  => \x27\x27,
+                \x27required\x27    => false,
+                \x27multiple\x27    => false,
+                \x27modal_route\x27 => null, // disable \"Add new\" option in ajax lookup
+            ]
+        );
+
+        \$builder->add(
+            \x27campaignId\x27,
+            CampaignListType::class,
+            [
+                \x27label\x27       => \x27mautic.email.campaignId.filter\x27,
+                \x27label_attr\x27  => [\x27class\x27 => \x27control-label\x27],
+                \x27attr\x27        => [\x27class\x27 => \x27form-control\x27],
+                \x27empty_data\x27  => \x27\x27,
+                \x27placeholder\x27 => \x27\x27,
+                \x27required\x27    => false,
+                \x27multiple\x27    => false,
+            ]
+        );
+
+        \$builder->add(
+            \x27segmentId\x27,
+            LeadListType::class,
+            [
+                \x27label\x27      => \x27mautic.email.segmentId.filter\x27,
+                \x27label_attr\x27 => [\x27class\x27 => \x27control-label\x27],
+                \x27attr\x27       => [\x27class\x27 => \x27form-control\x27],
+                \x27empty_data\x27 => \x27\x27,
+                \x27required\x27   => false,
+            ]
+        );
+    }
+
+    public function getBlockPrefix(): string
+    {
+        return \x27email_dashboard_best_hours_widget\x27;
+    }
+}
+";
+        yield from [];
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getTemplateName(): string
+    {
+        return "@bundles/EmailBundle/Form/Type/DashboardBestHoursWidgetType.php";
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getDebugInfo(): array
+    {
+        return array (  42 => 1,);
+    }
+
+    public function getSourceContext(): Source
+    {
+        return new Source("", "@bundles/EmailBundle/Form/Type/DashboardBestHoursWidgetType.php", "/var/www/html/mautic/app/bundles/EmailBundle/Form/Type/DashboardBestHoursWidgetType.php");
+    }
+}

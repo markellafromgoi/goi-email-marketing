@@ -1,0 +1,11 @@
+--- php/elFinder.class.php
++++ php/elFinder.class.php
+@@ -4394,7 +4394,7 @@ class elFinder
+     protected function utime()
+     {
+         $time = explode(" ", microtime());
+-        return (double)$time[1] + (double)$time[0];
++        return (float)$time[1] + (float)$time[0];
+     }
+ 
+     /**

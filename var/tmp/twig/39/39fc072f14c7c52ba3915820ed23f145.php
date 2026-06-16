@@ -1,0 +1,66 @@
+<?php
+
+use Twig\Environment;
+use Twig\Error\LoaderError;
+use Twig\Error\RuntimeError;
+use Twig\Extension\CoreExtension;
+use Twig\Extension\SandboxExtension;
+use Twig\Markup;
+use Twig\Sandbox\SecurityError;
+use Twig\Sandbox\SecurityNotAllowedTagError;
+use Twig\Sandbox\SecurityNotAllowedFilterError;
+use Twig\Sandbox\SecurityNotAllowedFunctionError;
+use Twig\Source;
+use Twig\Template;
+use Twig\TemplateWrapper;
+
+/* @bundles/CoreBundle/Assets/pictograms/mobile.svg */
+class __TwigTemplate_1caab85421c7df72869590e8fbdf74dd extends Template
+{
+    private Source $source;
+    /**
+     * @var array<string, Template>
+     */
+    private array $macros = [];
+
+    public function __construct(Environment $env)
+    {
+        parent::__construct($env);
+
+        $this->source = $this->getSourceContext();
+
+        $this->parent = false;
+
+        $this->blocks = [
+        ];
+    }
+
+    protected function doDisplay(array $context, array $blocks = []): iterable
+    {
+        $macros = $this->macros;
+        // line 1
+        yield "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><path d=\"M23,31.36H9c-1.301,0-2.36-1.059-2.36-2.36V3\tc0-1.301,1.059-2.36,2.36-2.36h14c1.302,0,2.36,1.059,2.36,2.36v26C25.36,30.302,24.302,31.36,23,31.36z M9,1.36\tC8.096,1.36,7.36,2.096,7.36,3v26c0,0.904,0.736,1.64,1.64,1.64h14c0.904,0,1.64-0.735,1.64-1.64V3c0-0.904-0.735-1.64-1.64-1.64H9z M16,28.36c-0.75,0-1.36-0.61-1.36-1.36c0-0.374,0.152-0.713,0.397-0.959l-3.35-5.862c-0.063-0.11-0.063-0.247,0-0.357l8-14\tl0.625,0.357L12.415,20l3.247,5.683C15.77,25.655,15.883,25.64,16,25.64c0.75,0,1.36,0.61,1.36,1.36S16.75,28.36,16,28.36z M16,26.36c-0.353,0-0.64,0.287-0.64,0.64s0.287,0.64,0.64,0.64s0.64-0.287,0.64-0.64S16.353,26.36,16,26.36z\"/></svg>";
+        yield from [];
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getTemplateName(): string
+    {
+        return "@bundles/CoreBundle/Assets/pictograms/mobile.svg";
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getDebugInfo(): array
+    {
+        return array (  42 => 1,);
+    }
+
+    public function getSourceContext(): Source
+    {
+        return new Source("", "@bundles/CoreBundle/Assets/pictograms/mobile.svg", "/var/www/html/mautic/app/bundles/CoreBundle/Assets/pictograms/mobile.svg");
+    }
+}

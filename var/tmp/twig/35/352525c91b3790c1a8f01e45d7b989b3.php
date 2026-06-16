@@ -1,0 +1,66 @@
+<?php
+
+use Twig\Environment;
+use Twig\Error\LoaderError;
+use Twig\Error\RuntimeError;
+use Twig\Extension\CoreExtension;
+use Twig\Extension\SandboxExtension;
+use Twig\Markup;
+use Twig\Sandbox\SecurityError;
+use Twig\Sandbox\SecurityNotAllowedTagError;
+use Twig\Sandbox\SecurityNotAllowedFilterError;
+use Twig\Sandbox\SecurityNotAllowedFunctionError;
+use Twig\Source;
+use Twig\Template;
+use Twig\TemplateWrapper;
+
+/* @bundles/CoreBundle/Assets/pictograms/touch--gesture.svg */
+class __TwigTemplate_2a5499eb48f13d83afb30cf287dc61aa extends Template
+{
+    private Source $source;
+    /**
+     * @var array<string, Template>
+     */
+    private array $macros = [];
+
+    public function __construct(Environment $env)
+    {
+        parent::__construct($env);
+
+        $this->source = $this->getSourceContext();
+
+        $this->parent = false;
+
+        $this->blocks = [
+        ];
+    }
+
+    protected function doDisplay(array $context, array $blocks = []): iterable
+    {
+        $macros = $this->macros;
+        // line 1
+        yield "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><path d=\"M31.36,2v20h-0.72V2.36H1.36v22.28H12v0.721H1c-0.199,0-0.36-0.161-0.36-0.36V2\tc0-0.199,0.161-0.36,0.36-0.36h30C31.199,1.64,31.36,1.801,31.36,2z M27.5,23.14c-0.455,0-0.867,0.171-1.191,0.443\tc-0.19-0.825-0.928-1.443-1.809-1.443c-0.52,0-0.99,0.216-1.327,0.561c-0.3-0.625-0.934-1.061-1.673-1.061\tc-0.431,0-0.824,0.154-1.14,0.401V16.5c0-1.025-0.835-1.86-1.86-1.86s-1.86,0.834-1.86,1.86v9.541\tc-0.316-0.248-0.709-0.402-1.14-0.402c-1.025,0-1.86,0.835-1.86,1.86V30h0.72v-2.5c0-0.629,0.512-1.14,1.14-1.14\ts1.14,0.511,1.14,1.14V28v2h0.72v-2v-0.5v-11c0-0.628,0.511-1.14,1.14-1.14s1.14,0.512,1.14,1.14V27c0,0.199,0.161,0.36,0.36,0.36\ts0.36-0.161,0.36-0.36v-3.5c0-0.629,0.511-1.14,1.14-1.14s1.14,0.511,1.14,1.14V27c0,0.199,0.161,0.36,0.36,0.36\ts0.36-0.161,0.36-0.36v-3c0-0.629,0.511-1.14,1.14-1.14s1.14,0.511,1.14,1.14v3c0,0.199,0.161,0.36,0.36,0.36s0.36-0.161,0.36-0.36\tv-2c0-0.629,0.511-1.14,1.14-1.14s1.14,0.511,1.14,1.14v5h0.721v-5C29.36,23.975,28.525,23.14,27.5,23.14z\"/></svg>";
+        yield from [];
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getTemplateName(): string
+    {
+        return "@bundles/CoreBundle/Assets/pictograms/touch--gesture.svg";
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getDebugInfo(): array
+    {
+        return array (  42 => 1,);
+    }
+
+    public function getSourceContext(): Source
+    {
+        return new Source("", "@bundles/CoreBundle/Assets/pictograms/touch--gesture.svg", "/var/www/html/mautic/app/bundles/CoreBundle/Assets/pictograms/touch--gesture.svg");
+    }
+}

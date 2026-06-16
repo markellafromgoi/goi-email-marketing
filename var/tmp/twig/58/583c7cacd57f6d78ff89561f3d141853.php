@@ -1,0 +1,100 @@
+<?php
+
+use Twig\Environment;
+use Twig\Error\LoaderError;
+use Twig\Error\RuntimeError;
+use Twig\Extension\CoreExtension;
+use Twig\Extension\SandboxExtension;
+use Twig\Markup;
+use Twig\Sandbox\SecurityError;
+use Twig\Sandbox\SecurityNotAllowedTagError;
+use Twig\Sandbox\SecurityNotAllowedFilterError;
+use Twig\Sandbox\SecurityNotAllowedFunctionError;
+use Twig\Source;
+use Twig\Template;
+use Twig\TemplateWrapper;
+
+/* @bundles/CoreBundle/Helper/ListParser/BarListParser.php */
+class __TwigTemplate_fb42eb619c98047c8d6619f871c0293b extends Template
+{
+    private Source $source;
+    /**
+     * @var array<string, Template>
+     */
+    private array $macros = [];
+
+    public function __construct(Environment $env)
+    {
+        parent::__construct($env);
+
+        $this->source = $this->getSourceContext();
+
+        $this->parent = false;
+
+        $this->blocks = [
+        ];
+    }
+
+    protected function doDisplay(array $context, array $blocks = []): iterable
+    {
+        $macros = $this->macros;
+        // line 1
+        yield "<?php
+
+namespace Mautic\\CoreBundle\\Helper\\ListParser;
+
+use Mautic\\CoreBundle\\Helper\\ListParser\\Exception\\FormatNotSupportedException;
+
+class BarListParser implements ListParserInterface
+{
+    public function parse(\$list): array
+    {
+        if (!is_string(\$list)) {
+            throw new FormatNotSupportedException();
+        }
+
+        if (!str_contains(\$list, \x27|\x27)) {
+            throw new FormatNotSupportedException();
+        }
+
+        // label/value pairs
+        \$parts = explode(\x27||\x27, \$list);
+        if (count(\$parts) > 1) {
+            \$labels = explode(\x27|\x27, \$parts[0]);
+            \$values = explode(\x27|\x27, \$parts[1]);
+
+            return array_combine(\$values, \$labels);
+        }
+
+        // label and values are the same
+        \$labels = explode(\x27|\x27, \$list);
+        \$values = \$labels;
+
+        return array_combine(\$values, \$labels);
+    }
+}
+";
+        yield from [];
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getTemplateName(): string
+    {
+        return "@bundles/CoreBundle/Helper/ListParser/BarListParser.php";
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getDebugInfo(): array
+    {
+        return array (  42 => 1,);
+    }
+
+    public function getSourceContext(): Source
+    {
+        return new Source("", "@bundles/CoreBundle/Helper/ListParser/BarListParser.php", "/var/www/html/mautic/app/bundles/CoreBundle/Helper/ListParser/BarListParser.php");
+    }
+}

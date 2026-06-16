@@ -1,0 +1,66 @@
+<?php
+
+use Twig\Environment;
+use Twig\Error\LoaderError;
+use Twig\Error\RuntimeError;
+use Twig\Extension\CoreExtension;
+use Twig\Extension\SandboxExtension;
+use Twig\Markup;
+use Twig\Sandbox\SecurityError;
+use Twig\Sandbox\SecurityNotAllowedTagError;
+use Twig\Sandbox\SecurityNotAllowedFilterError;
+use Twig\Sandbox\SecurityNotAllowedFunctionError;
+use Twig\Source;
+use Twig\Template;
+use Twig\TemplateWrapper;
+
+/* @bundles/CoreBundle/Assets/pictograms/forecasting.svg */
+class __TwigTemplate_31de33f73941bdf551e65eaafccfd66a extends Template
+{
+    private Source $source;
+    /**
+     * @var array<string, Template>
+     */
+    private array $macros = [];
+
+    public function __construct(Environment $env)
+    {
+        parent::__construct($env);
+
+        $this->source = $this->getSourceContext();
+
+        $this->parent = false;
+
+        $this->blocks = [
+        ];
+    }
+
+    protected function doDisplay(array $context, array $blocks = []): iterable
+    {
+        $macros = $this->macros;
+        // line 1
+        yield "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><path d=\"M16,0.64C7.53,0.64,0.64,7.53,0.64,16\tS7.53,31.36,16,31.36S31.36,24.47,31.36,16S24.47,0.64,16,0.64z M16,30.64c-5.443,0-10.202-2.985-12.725-7.405L11,15.509\tl5.746,5.746c0.141,0.141,0.368,0.141,0.509,0l9.385-9.385V14h0.721v-3.36H24v0.72h2.131L17,20.491l-5.746-5.746\tc-0.141-0.141-0.368-0.141-0.509,0l-7.826,7.826C1.922,20.595,1.36,18.361,1.36,16C1.36,7.927,7.927,1.36,16,1.36\tc8.072,0,14.64,6.567,14.64,14.64C30.64,24.072,24.072,30.64,16,30.64z\"/></svg>";
+        yield from [];
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getTemplateName(): string
+    {
+        return "@bundles/CoreBundle/Assets/pictograms/forecasting.svg";
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getDebugInfo(): array
+    {
+        return array (  42 => 1,);
+    }
+
+    public function getSourceContext(): Source
+    {
+        return new Source("", "@bundles/CoreBundle/Assets/pictograms/forecasting.svg", "/var/www/html/mautic/app/bundles/CoreBundle/Assets/pictograms/forecasting.svg");
+    }
+}

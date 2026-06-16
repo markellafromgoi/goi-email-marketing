@@ -1,0 +1,66 @@
+<?php
+
+use Twig\Environment;
+use Twig\Error\LoaderError;
+use Twig\Error\RuntimeError;
+use Twig\Extension\CoreExtension;
+use Twig\Extension\SandboxExtension;
+use Twig\Markup;
+use Twig\Sandbox\SecurityError;
+use Twig\Sandbox\SecurityNotAllowedTagError;
+use Twig\Sandbox\SecurityNotAllowedFilterError;
+use Twig\Sandbox\SecurityNotAllowedFunctionError;
+use Twig\Source;
+use Twig\Template;
+use Twig\TemplateWrapper;
+
+/* @bundles/CoreBundle/Assets/pictograms/austin--texas.svg */
+class __TwigTemplate_794281d6b3ca9e4c704b590ab2c29a67 extends Template
+{
+    private Source $source;
+    /**
+     * @var array<string, Template>
+     */
+    private array $macros = [];
+
+    public function __construct(Environment $env)
+    {
+        parent::__construct($env);
+
+        $this->source = $this->getSourceContext();
+
+        $this->parent = false;
+
+        $this->blocks = [
+        ];
+    }
+
+    protected function doDisplay(array $context, array $blocks = []): iterable
+    {
+        $macros = $this->macros;
+        // line 1
+        yield "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><path d=\"M23,31.36h-2c-0.071,0-0.141-0.021-0.199-0.061\tl-3-2C17.7,29.232,17.64,29.12,17.64,29v-2.891l-3.833-5.749h-2.658l-1.895,1.895c-0.07,0.07-0.159,0.135-0.267,0.104\tc-0.099-0.003-0.193-0.047-0.259-0.122l-7-8c-0.093-0.106-0.115-0.257-0.057-0.386C1.73,13.723,1.859,13.64,2,13.64h7.64V1\tc0-0.199,0.161-0.36,0.36-0.36h7c0.199,0,0.36,0.161,0.36,0.36v4.777l3.725,1.863H30c0.199,0,0.36,0.161,0.36,0.36v12\tc0,0.116-0.057,0.226-0.151,0.293l-6.849,4.893V31C23.36,31.199,23.199,31.36,23,31.36z M21.109,30.64h1.53V25\tc0-0.116,0.057-0.226,0.151-0.293l6.849-4.893V8.36H21c-0.056,0-0.111-0.013-0.161-0.038l-4-2C16.717,6.261,16.64,6.136,16.64,6\tV1.36h-6.28V14c0,0.199-0.161,0.36-0.36,0.36H2.793l6.224,7.114l1.728-1.729c0.067-0.067,0.159-0.105,0.254-0.105h3\tc0.121,0,0.233,0.061,0.299,0.161l4,6c0.039,0.059,0.061,0.128,0.061,0.199v2.808L21.109,30.64z M23.745,19.255L23,18.509\tl-0.745,0.746l-0.51-0.51L22.491,18l-0.746-0.745l0.51-0.509L23,17.491l0.745-0.746l0.51,0.509L23.509,18l0.746,0.745L23.745,19.255\tz\"/></svg>";
+        yield from [];
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getTemplateName(): string
+    {
+        return "@bundles/CoreBundle/Assets/pictograms/austin--texas.svg";
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getDebugInfo(): array
+    {
+        return array (  42 => 1,);
+    }
+
+    public function getSourceContext(): Source
+    {
+        return new Source("", "@bundles/CoreBundle/Assets/pictograms/austin--texas.svg", "/var/www/html/mautic/app/bundles/CoreBundle/Assets/pictograms/austin--texas.svg");
+    }
+}

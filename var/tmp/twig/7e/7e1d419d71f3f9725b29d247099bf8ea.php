@@ -1,0 +1,66 @@
+<?php
+
+use Twig\Environment;
+use Twig\Error\LoaderError;
+use Twig\Error\RuntimeError;
+use Twig\Extension\CoreExtension;
+use Twig\Extension\SandboxExtension;
+use Twig\Markup;
+use Twig\Sandbox\SecurityError;
+use Twig\Sandbox\SecurityNotAllowedTagError;
+use Twig\Sandbox\SecurityNotAllowedFilterError;
+use Twig\Sandbox\SecurityNotAllowedFunctionError;
+use Twig\Source;
+use Twig\Template;
+use Twig\TemplateWrapper;
+
+/* @bundles/CoreBundle/Assets/pictograms/escalator--up.svg */
+class __TwigTemplate_ea6e37e50cdd7895f539ae7c64443b47 extends Template
+{
+    private Source $source;
+    /**
+     * @var array<string, Template>
+     */
+    private array $macros = [];
+
+    public function __construct(Environment $env)
+    {
+        parent::__construct($env);
+
+        $this->source = $this->getSourceContext();
+
+        $this->parent = false;
+
+        $this->blocks = [
+        ];
+    }
+
+    protected function doDisplay(array $context, array $blocks = []): iterable
+    {
+        $macros = $this->macros;
+        // line 1
+        yield "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><path d=\"M8.643,29.36H5c-2.404,0-4.36-1.956-4.36-4.36S2.596,20.639,5,20.639h1.409L21.718,5.332\tc0.439-0.439,1.048-0.691,1.669-0.691H27c2.404,0,4.36,1.956,4.36,4.36s-1.956,4.36-4.36,4.36h-1.379L10.311,28.67\tC9.872,29.108,9.264,29.36,8.643,29.36z M5,21.359c-2.007,0-3.641,1.633-3.641,3.641c0,2.007,1.633,3.64,3.64,3.64h3.643\tc0.432,0,0.854-0.175,1.16-0.48l15.414-15.414c0.067-0.068,0.159-0.105,0.255-0.105H27c2.007,0,3.64-1.633,3.64-3.64\tS29.007,5.36,27,5.36h-3.613c-0.432,0-0.854,0.175-1.159,0.48L6.836,21.23c-0.066,0.078-0.165,0.129-0.276,0.129H5z M23.255,29.255\tl-0.51-0.51l7.386-7.385H25v-0.72h6.36V27h-0.72v-5.131L23.255,29.255z M5.36,18H4.64v-5c0-1.853,1.507-3.36,3.36-3.36\tc1.848,0,3.352,1.512,3.352,3.372h-0.72c0-1.462-1.181-2.652-2.632-2.652c-1.456,0-2.64,1.185-2.64,2.64C5.36,13,5.36,18,5.36,18z M8,8.36C6.699,8.36,5.64,7.301,5.64,6S6.699,3.64,8,3.64S10.36,4.699,10.36,6S9.302,8.36,8,8.36z M8,4.36\tC7.096,4.36,6.36,5.096,6.36,6S7.096,7.64,8,7.64S9.641,6.904,9.641,6S8.905,4.36,8,4.36z\"/></svg>";
+        yield from [];
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getTemplateName(): string
+    {
+        return "@bundles/CoreBundle/Assets/pictograms/escalator--up.svg";
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getDebugInfo(): array
+    {
+        return array (  42 => 1,);
+    }
+
+    public function getSourceContext(): Source
+    {
+        return new Source("", "@bundles/CoreBundle/Assets/pictograms/escalator--up.svg", "/var/www/html/mautic/app/bundles/CoreBundle/Assets/pictograms/escalator--up.svg");
+    }
+}

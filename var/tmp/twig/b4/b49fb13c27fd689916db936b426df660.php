@@ -1,0 +1,66 @@
+<?php
+
+use Twig\Environment;
+use Twig\Error\LoaderError;
+use Twig\Error\RuntimeError;
+use Twig\Extension\CoreExtension;
+use Twig\Extension\SandboxExtension;
+use Twig\Markup;
+use Twig\Sandbox\SecurityError;
+use Twig\Sandbox\SecurityNotAllowedTagError;
+use Twig\Sandbox\SecurityNotAllowedFilterError;
+use Twig\Sandbox\SecurityNotAllowedFunctionError;
+use Twig\Source;
+use Twig\Template;
+use Twig\TemplateWrapper;
+
+/* @bundles/CoreBundle/Assets/pictograms/visual--design.svg */
+class __TwigTemplate_61cb345746282692c0d9ca08ef6e9712 extends Template
+{
+    private Source $source;
+    /**
+     * @var array<string, Template>
+     */
+    private array $macros = [];
+
+    public function __construct(Environment $env)
+    {
+        parent::__construct($env);
+
+        $this->source = $this->getSourceContext();
+
+        $this->parent = false;
+
+        $this->blocks = [
+        ];
+    }
+
+    protected function doDisplay(array $context, array $blocks = []): iterable
+    {
+        $macros = $this->macros;
+        // line 1
+        yield "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\"><path d=\"M6,30.36c-1.301,0-2.36-1.059-2.36-2.36c0-1.179,0.869-2.159,2-2.333V18.36H4\tc-0.199,0-0.36-0.161-0.36-0.36v-4c0-0.199,0.161-0.36,0.36-0.36h1.64V6.333c-1.131-0.174-2-1.154-2-2.333\tc0-1.301,1.059-2.36,2.36-2.36S8.36,2.699,8.36,4c0,1.179-0.869,2.159-2,2.333v5.34C8.184,6.391,13.262,2.64,19,2.64\tc1.759,0,3.464,0.335,5.074,0.997C24.502,3.034,25.206,2.64,26,2.64c1.302,0,2.36,1.059,2.36,2.36S27.302,7.36,26,7.36\tS23.64,6.301,23.64,5c0-0.25,0.039-0.491,0.111-0.717C22.242,3.67,20.646,3.36,19,3.36c-6.039,0-11.304,4.391-12.42,10.28H8\tc0.199,0,0.36,0.161,0.36,0.36v4c0,0.199-0.161,0.36-0.36,0.36H6.58C7.695,24.249,12.961,28.64,19,28.64\tc1.646,0,3.243-0.311,4.751-0.923C23.679,27.49,23.64,27.25,23.64,27c0-1.302,1.059-2.36,2.36-2.36s2.36,1.059,2.36,2.36\ts-1.059,2.36-2.36,2.36c-0.794,0-1.498-0.395-1.926-0.998C22.465,29.024,20.76,29.36,19,29.36c-5.739,0-10.816-3.751-12.64-9.033\tv5.34c1.131,0.174,2,1.154,2,2.333C8.36,29.302,7.301,30.36,6,30.36z M6,26.36c-0.904,0-1.64,0.735-1.64,1.64S5.096,29.64,6,29.64\tS7.64,28.904,7.64,28S6.904,26.36,6,26.36z M26,25.36c-0.904,0-1.64,0.735-1.64,1.64s0.735,1.64,1.64,1.64s1.64-0.735,1.64-1.64\tS26.904,25.36,26,25.36z M4.36,17.64h3.28v-3.28H4.36V17.64z M26,3.36c-0.904,0-1.64,0.736-1.64,1.64S25.096,6.64,26,6.64\tS27.64,5.904,27.64,5S26.904,3.36,26,3.36z M6,2.36C5.096,2.36,4.36,3.096,4.36,4S5.096,5.64,6,5.64S7.64,4.904,7.64,4\tS6.904,2.36,6,2.36z\"/></svg>";
+        yield from [];
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getTemplateName(): string
+    {
+        return "@bundles/CoreBundle/Assets/pictograms/visual--design.svg";
+    }
+
+    /**
+     * @codeCoverageIgnore
+     */
+    public function getDebugInfo(): array
+    {
+        return array (  42 => 1,);
+    }
+
+    public function getSourceContext(): Source
+    {
+        return new Source("", "@bundles/CoreBundle/Assets/pictograms/visual--design.svg", "/var/www/html/mautic/app/bundles/CoreBundle/Assets/pictograms/visual--design.svg");
+    }
+}
